@@ -23,8 +23,9 @@
 
     /* Navbar */
     .navbar {
-      background-color: var(--light-bg);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      /*background-color: var(--light-bg);*/
+      background-color: rgb(240, 235, 216);
+      box-shadow: 0 2px 8px rgba(1, 0, 0, 0.07);
     }
     .navbar-brand span {
       color: var(--primary-color);
@@ -33,12 +34,22 @@
     }
     .logo-blur {
   border-radius: 150px;
-  box-shadow: 0 0 12px rgba(120, 131, 60, 0.25); /* subtle olive glow */
+  box-shadow: none;
+  border: none;
+  outline: none; /* subtle olive glow */
   backdrop-filter: blur(2px); /* softens background edges */
   transition: box-shadow 0.3s ease;
   box-shadow: 0 0 15px rgba(120, 131, 60, 0.35);
+  filter: 2px;
+    width: 180px;
+  height: auto;
+  mask-image: radial-gradient(circle, black 70%, transparent 100%);
+  -webkit-mask-image: radial-gradient(circle, black 70%, transparent 100%);
+
+
+
   .logo-blur {
-  border: 4px solid rgba(28, 42, 55, 0.3); /* 30% opacity navy border */
+  border: none;
   border-radius: 12px;
   width: auto;
 }
@@ -114,11 +125,12 @@
   <nav class="navbar navbar-expand-lg py-3">
     <div class="container">
       <a class="navbar-brand d-flex align-items-center" href="#">
-  <img src="2025-11-02 at 23.32.54_c3e4ff9f.jpg" 
+  <img src="2025-11-04 at 09.09.55_881af6e0.jpg" 
        alt="Octorvia Logo" 
        height="120" 
        class="me-2 logo-blur">
   <span></span>
+  <h1></h1>
 </a>
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -142,18 +154,22 @@
   <section class="hero">
     <div class="container">
       <h1>Powering Smart Infrastructure & City Innovation</h1>
-      <p>Octorvia connects builders, investors, and communities through technology-driven infrastructure intelligence.</p>
-      <a href="#get-started" class="btn btn-accent mt-4 px-4 py-2">Explore Octorvia</a>
+      <p>Otorvia connects builders, investors, and communities through technology-driven infrastructure intelligence.</p>
+      <a href="#get-started" class="btn btn-accent mt-4 px-4 py-2">Explore Otorvia</a>
     </div>
   </section>
 
   <!-- About -->
   <section id="about" class="py-5 text-center">
     <div class="container">
-      <h2 class="fw-bold mb-4" style="color: var(--primary-color);">About Octorvia</h2>
+      <h2 class="fw-bold mb-4" style="color: var(--primary-color);">About Otorvia</h2>
       <p class="lead mx-auto" style="max-width: 800px;">
-        Octorvia is a modern platform designed to revolutionize trade and investment in minerals and real estate.
-        We bridge the gap between opportunity and innovation — empowering smart development for a sustainable future.
+          Otorvia is a groundbreaking AI-powered platform revolutionizing trade and investment in
+      emerging markets, beginning with Africa.
+       We connect investors with vetted, high-value real-
+      world deals, leveraging cutting-edge technology to mitigate risk, enhance transparency, and
+      maximize returns.  Otorvia democratizes access to previously inaccessible opportunities,
+      driving sustainable economic growth and fostering prosperity
       </p>
     </div>
   </section>
@@ -192,15 +208,15 @@
   <section id="contact" class="py-5 text-center">
     <div class="container">
       <h2 class="fw-bold mb-3" style="color: var(--primary-color);">Get in Touch</h2>
-      <p class="lead mb-4">Join the Octorvia movement and transform your infrastructure vision into impact.</p>
-      <a href="mailto:info@octorvia.com" class="btn btn-accent px-4 py-2">Contact Us</a>
+      <p class="lead mb-4">Join the Otorvia movement and transform your infrastructure vision into impact.</p>
+      <a href="mailto:info@otorvia.com" class="btn btn-accent px-4 py-2">Contact Us</a>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
     <div class="container">
-      <p class="mb-0">&copy; 2025 Octorvia. All rights reserved.</p>
+      <p class="mb-0">&copy; 2025 Otorvia. All rights reserved.</p>
     </div>
   </footer>
 
